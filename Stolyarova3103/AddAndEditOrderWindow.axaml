@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Stolyarova3103.AddAndEditOrderWindow"
+        Title="AddAndEditOrderWindow">
+    <DockPanel Margin="15">
+        <Button Content="Назад" DockPanel.Dock="Top" Click="Button_Click_1"/>
+  <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10">
+	  <TextBox Name="idOrderBox" Watermark="Артикул"/>
+      <ComboBox Name="StatusCombo" PlaceholderText="Статус"/>
+      <ComboBox Name="AddressCombo" PlaceholderText="Адрес пункта выдачи"/>
+      <TextBlock Text="Дата создания"/>
+      <DatePicker Name="CreateDate"/>
+      <TextBlock Text="Дата доставки"/>
+      <DatePicker Name="DeliveryDate"/>
+      <Button Content="Сохранить" Click="Button_Click"/>
+  </StackPanel>
+        </DockPanel>
+</Window>

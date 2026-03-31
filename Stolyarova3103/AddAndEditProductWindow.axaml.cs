@@ -18,6 +18,7 @@ public partial class AddAndEditProductWindow : Window
 
     User _user;
     string namePhoto;
+    Product _product;
     public AddAndEditProductWindow()
     {
         InitializeComponent();
@@ -33,6 +34,9 @@ public partial class AddAndEditProductWindow : Window
     {
         InitializeComponent();
         _user = user;
+        _product = product;
+        ArticulBlock.Text = _product.ProductArticul;
+        SetInfo();
         PullComboBoxes();
     }
 
@@ -51,6 +55,20 @@ public partial class AddAndEditProductWindow : Window
         ProviderCombo.ItemsSource = providers;
         CategoryCombo.ItemsSource = categor;
         UnitCombo.ItemsSource = units;
+    }
+
+    private void SetInfo()
+    {
+        NameCatCombo.SelectedItem = _product.Namecat.NamecatName;
+        ManufCombo.SelectedItem = _product.Manufacturer.ManufacturerName;
+        ProviderCombo.SelectedItem = _product.Provider.ProviderName;
+        CategoryCombo.SelectedItem = _product.Category.CategoryName;
+        UnitCombo.SelectedItem = _product.Unit.UnitName;
+        DescriptionBox.Text = _product.ProductDescription;
+        PriceBox.Text = _product.ProductPrice.ToString();
+        ActivDiscBox.Text = _product.ProductActiveDiscount.ToString();
+        CountBox.Text = _product.ProductCount.ToString();
+        PreviewImage.Source = _product.ProductImagesWithDef;
     }
 
     private async void Button_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
@@ -99,9 +117,9 @@ public partial class AddAndEditProductWindow : Window
         if (ActivDiscBox.Text == null) errors.AppendLine("Дейсвующая скидка не заполнена");
         if (CountBox.Text == null) errors.AppendLine("Количество на складе не заполнено");
 
-        if (!double.TryParse(PriceBox.Text, out double price)) errors.AppendLine("Цена не в числовом формате");
-        if (!int.TryParse(ActivDiscBox.Text, out int activDiscount)) errors.AppendLine("Действующая скидка не в числовом формате");
-        if (!int.TryParse(CountBox.Text, out int count)) errors.AppendLine("Количество на складе не в числовом формате");
+        if (!double.TryParse(PriceBox.Text, out double price) && PriceBox.Text != null) errors.AppendLine("Цена не в числовом формате");
+        if (!int.TryParse(ActivDiscBox.Text, out int activDiscount) && ActivDiscBox.Text != null) errors.AppendLine("Действующая скидка не в числовом формате");
+        if (!int.TryParse(CountBox.Text, out int count) && CountBox.Text != null) errors.AppendLine("Количество на складе не в числовом формате");
 
         if (errors.Length > 0)
         {
@@ -110,7 +128,7 @@ public partial class AddAndEditProductWindow : Window
             await message.ShowAsync();
         }
 
-        else
+        else if (_product == null)
         {
             var articul = Guid.NewGuid().ToString("N").ToUpper().Substring(26);
             var newProduct = new Product
@@ -136,5 +154,31 @@ public partial class AddAndEditProductWindow : Window
             adminAndManager.Show();
             Close();
         }
+        else
+        {
+            _product.ProductPrice = price;
+            _product.ProductActiveDiscount = activDiscount;
+            _product.ProductCount = count;
+            _product.ProductDescription = DescriptionBox.Text;
+            _product.NamecatId = context.NameCats.Where(x => x.NamecatName == NameCatCombo.SelectedItem.ToString()).Select(x => x.NamecatId).FirstOrDefault();
+            _product.UnitId = context.Units.Where(x => x.UnitName == UnitCombo.SelectedItem.ToString()).Select(x => x.UnitId).FirstOrDefault();
+            _product.ProviderId = context.Providers.Where(x => x.ProviderName == ProviderCombo.SelectedItem.ToString()).Select(x => x.ProviderId).FirstOrDefault();
+            _product.ManufacturerId = context.Manufacturers.Where(x => x.ManufacturerName == ManufCombo.SelectedItem.ToString()).Select(x => x.ManufacturerId).FirstOrDefault();
+            _product.CategoryId = context.Categories.Where(x => x.CategoryName == CategoryCombo.SelectedItem.ToString()).Select(x => x.CategoryId).FirstOrDefault();
+            _product.ProducImage = namePhoto;
+
+            context.Products.Update(_product);
+            context.SaveChanges();
+            AdminAndManagerWindow adminAndManager = new AdminAndManagerWindow(_user);
+            adminAndManager.Show();
+            Close();
+        }
+    }
+
+    private void Button_Click_2(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        AdminAndManagerWindow adminAndManager = new AdminAndManagerWindow(_user);
+        adminAndManager.Show();
+        Close();
     }
 }

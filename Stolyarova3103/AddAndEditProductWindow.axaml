@@ -5,8 +5,13 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Stolyarova3103.AddAndEditProductWindow"
         Title="AddAndEditProductWindow">
+    <DockPanel Margin="15">
+    <Button Content="Назад" DockPanel.Dock="Top" Click="Button_Click_2"/>
   <StackPanel Spacing="10" Margin="15" 
               HorizontalAlignment="Center" VerticalAlignment="Center">
+      <Border>
+		  <TextBlock Name="ArticulBlock"/>
+      </Border>
       <ComboBox Name="NameCatCombo" PlaceholderText="Наименование" HorizontalAlignment="Center"/>
       <ComboBox Name="ManufCombo" PlaceholderText="Производитель" HorizontalAlignment="Center"/>
       <ComboBox Name="ProviderCombo" PlaceholderText="Поставщик" HorizontalAlignment="Center"/>
@@ -21,4 +26,5 @@
       <Image Height="100" HorizontalAlignment="Center" Name="PreviewImage"/>
       <Button Content="Сохранить" Click="Button_Click_1"/>
   </StackPanel>
+  </DockPanel>
 </Window>

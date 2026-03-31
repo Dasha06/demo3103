@@ -31,6 +31,9 @@ build_property.EnableGeneratedComInterfaceComImportInterop =
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
+[C:/Users/User1.11/source/repos/Stolyarova3103/Stolyarova3103/AddAndEditOrderWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [C:/Users/User1.11/source/repos/Stolyarova3103/Stolyarova3103/AddAndEditProductWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
@@ -41,6 +44,9 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [C:/Users/User1.11/source/repos/Stolyarova3103/Stolyarova3103/MainWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/User1.11/source/repos/Stolyarova3103/Stolyarova3103/OrdersWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [C:/Users/User1.11/source/repos/Stolyarova3103/Stolyarova3103/UserWindow.axaml]

@@ -1,9 +1,11 @@
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
 using Microsoft.EntityFrameworkCore;
 using MsBox.Avalonia;
 using Stolyarova3103.Models;
+using System;
 using System.IO;
 using System.Linq;
 
@@ -37,7 +39,7 @@ public partial class AdminAndManagerWindow : Window
         FilterCombo.ItemsSource = combos.OrderByDescending(x => x == "Все поставщики");
     }
 
-    private void GetInfo()
+    public void GetInfo()
     {
         var context = new StolyarovaContext();
         var productList = context.Products
@@ -83,6 +85,11 @@ public partial class AdminAndManagerWindow : Window
         OperationStackPanel.Children.Add(addProduct);
     }
 
+    private void DeleteProductClick(object? sender, RoutedEventArgs e)
+    {
+        throw new NotImplementedException();
+    }
+
     private void AddProduct_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
         AddAndEditProductWindow addAndEdit = new AddAndEditProductWindow(_user);
@@ -108,14 +115,21 @@ public partial class AdminAndManagerWindow : Window
     }
 
     private void Button_Click_1(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
-    { // orders
+    { 
+        OrdersWindow orders = new OrdersWindow(_user);
+        orders.Show();
+        Close();
     }
 
     private async void ProductListBox_SelectionChanged(object? sender, SelectionChangedEventArgs e)
     {
-        if (_user.Role.RoleName == "Администратор")
+        if (ProductListBox.SelectedItem != null && _user.Role.RoleName == "Администратор")
         {
-            // редактирование элемента
-        }    
+            Product product = ProductListBox.SelectedItem as Product;
+            
+            AddAndEditProductWindow addAndEdit = new AddAndEditProductWindow(_user, product);
+            addAndEdit.Show();
+            Close();
+        }
     }
 }

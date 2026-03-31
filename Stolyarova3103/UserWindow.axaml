@@ -12,7 +12,7 @@
         <Button Content="Выйти" Click="Button_Click"/>
         <TextBlock Grid.Column="2" Name="UserBlock" HorizontalAlignment="Right"/>
     </Grid>
-      <ListBox Background="#7FFF00" Name="ProductListBox">
+      <ListBox Background="#98FB98" Name="ProductListBox">
       <ListBox.ItemTemplate>
 		  <DataTemplate>
               <Border Background="{Binding Color}">

@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:CompileBindings="False"
+        x:Class="Stolyarova3103.OrdersWindow"
+        Title="OrdersWindow">
+  <DockPanel Margin="15">
+      <StackPanel DockPanel.Dock="Top" Name="ButtonsPanel"
+                   Margin="0,0,0,10" Orientation="Horizontal">
+        <Button Content="Назад" Click="Button_Click" />
+      </StackPanel>
+   
+      <ListBox Background="#98FB98" Name="OrderListBox" SelectionChanged="OrderListBox_SelectionChanged">
+		  <ListBox.ItemTemplate>
+			  <DataTemplate>
+				  <Grid ColumnDefinitions="600,200">
+					  <Grid RowDefinitions="*,*,*,*">
+						  <TextBlock Text="{Binding OrderId, StringFormat='Артикул заказа: {0}'}"/>
+                          <TextBlock Grid.Row="1" Text="{Binding Status.StatusName, StringFormat='Статус: {0}'}"/>
+                          <TextBlock Grid.Row="2" Text="{Binding Address.AddressName, StringFormat='Адрес пункта выдачи: {0}'}"/>
+                          <TextBlock Grid.Row="3" Text="{Binding OrderCreateDate, StringFormat='Дата заказа: {0}'}"/>
+                      </Grid>
+                      <TextBlock Grid.Column="1" Text="{Binding OrderDeliveryDate, StringFormat='Дата доставки: {0}'}"/>
+                  </Grid>
+              </DataTemplate>
+          </ListBox.ItemTemplate>
+      </ListBox>
+  </DockPanel>
+</Window>

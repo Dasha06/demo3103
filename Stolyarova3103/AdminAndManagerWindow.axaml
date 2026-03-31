@@ -37,11 +37,13 @@
 		  <Button Content="Заказы" Click="Button_Click_1"/>
       </StackPanel>
 
-      <ListBox Background="#7FFF00" Name="ProductListBox" SelectionChanged="ProductListBox_SelectionChanged">
+      <ListBox Background="#98FB98" Name="ProductListBox"  
+               SelectionChanged="ProductListBox_SelectionChanged">
       <ListBox.ItemTemplate>
 		  <DataTemplate>
               <Border Background="{Binding Color}">
-			      <Grid ColumnDefinitions="100,500,200" ColumnSpacing="10">
+			      <Grid ColumnDefinitions="100,500,200,100" 
+                        ColumnSpacing="10">
 				      <Image Source="{Binding ProductImagesWithDef}" Grid.Column="0"/>
                       <Grid Grid.Column="1" RowDefinitions="*,*,*,*,*,*,*">
 					      <StackPanel Orientation="Horizontal">
