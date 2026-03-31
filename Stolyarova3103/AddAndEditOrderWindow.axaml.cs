@@ -23,10 +23,12 @@ public partial class AddAndEditOrderWindow : Window
     {
         InitializeComponent();
         _user = user;
+        PullCombo();
     }
     public AddAndEditOrderWindow(User user, Order order)
     {
         InitializeComponent();
+        PullCombo();
         _user = user;
         _order = order;
         idOrderBox.Text = _order.OrderId.ToString();
@@ -34,6 +36,14 @@ public partial class AddAndEditOrderWindow : Window
         AddressCombo.SelectedItem = _order.Address.AddressName;
         CreateDate.SelectedDate = DateTimeOffset.Parse(_order.OrderCreateDate.ToString());
         DeliveryDate.SelectedDate = DateTimeOffset.Parse(_order.OrderDeliveryDate.ToString());
+    }
+
+    private void PullCombo()
+    {
+        var context = new StolyarovaContext();
+
+        StatusCombo.ItemsSource = context.Statuses.Select(x => x.StatusName).ToList();
+        AddressCombo.ItemsSource = context.Addresses.Select(x => x.AddressName).ToList();
     }
 
     private async void Button_Click(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
@@ -47,7 +57,7 @@ public partial class AddAndEditOrderWindow : Window
         if (CreateDate.SelectedDate == null) errors.AppendLine("Дата создания не выбрана");
         if (DeliveryDate.SelectedDate == null) errors.AppendLine("Дата доставки не выбрана");
 
-        if (int.TryParse(idOrderBox.Text, out int orderId) && idOrderBox.Text != null) errors.AppendLine("Артикул заказа не в числовом формате");
+        if (!int.TryParse(idOrderBox.Text, out int orderId) && idOrderBox.Text != null) errors.AppendLine("Артикул заказа не в числовом формате");
 
         if (errors.Length > 0)
         { 
@@ -57,8 +67,18 @@ public partial class AddAndEditOrderWindow : Window
         }
         else if (_order != null) 
         {
-            //_order.OrderId = orderId;
-            //_order.AddressId = 
+            _order.OrderId = orderId;
+            _order.AddressId = context.Addresses.Where(x => x.AddressName == AddressCombo.SelectedItem!.ToString()).Select(x => x.AddressId).FirstOrDefault();
+            _order.UserId = _user.UserId;
+            _order.OrderCreateDate = DateOnly.Parse(CreateDate.SelectedDate.ToString());
+            _order.OrderDeliveryDate = DateOnly.Parse(DeliveryDate.SelectedDate.ToString());
+
+            context.Orders.Update(_order);
+            context.SaveChanges();
+
+            OrdersWindow orders = new OrdersWindow(_user);
+            orders.Show();
+            Close();
         }
 
         else

@@ -11,6 +11,10 @@
       "RelativeMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|solutionrelative:stolyarova3103\\orderswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|c:\\users\\user1.11\\source\\repos\\stolyarova3103\\stolyarova3103\\addandeditproductwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|solutionrelative:stolyarova3103\\addandeditproductwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|c:\\users\\user1.11\\source\\repos\\stolyarova3103\\stolyarova3103\\orderswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|solutionrelative:stolyarova3103\\orderswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
@@ -37,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|c:\\users\\user1.11\\source\\repos\\stolyarova3103\\stolyarova3103\\addandeditproductwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|solutionrelative:stolyarova3103\\addandeditproductwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|c:\\users\\user1.11\\source\\repos\\stolyarova3103\\stolyarova3103\\addandeditproductwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD2F5D56-24A2-7BF9-9749-21CD97CE37B3}|Stolyarova3103\\Stolyarova3103.csproj|solutionrelative:stolyarova3103\\addandeditproductwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,72 +50,33 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrdersWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml.cs",
-              "RelativeDocumentMoniker": "Stolyarova3103\\OrdersWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml.cs",
-              "RelativeToolTip": "Stolyarova3103\\OrdersWindow.axaml.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAswD4AAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-31T12:30:20.031Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "App.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\App.axaml",
-              "RelativeDocumentMoniker": "Stolyarova3103\\App.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\App.axaml",
-              "RelativeToolTip": "Stolyarova3103\\App.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T12:31:02.306Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OrdersWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml",
-              "RelativeDocumentMoniker": "Stolyarova3103\\OrdersWindow.axaml",
-              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml",
-              "RelativeToolTip": "Stolyarova3103\\OrdersWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T12:30:20.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "UserWindow.axaml",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\UserWindow.axaml",
               "RelativeDocumentMoniker": "Stolyarova3103\\UserWindow.axaml",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\UserWindow.axaml",
               "RelativeToolTip": "Stolyarova3103\\UserWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T12:30:14.331Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T12:30:14.331Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AddAndEditOrderWindow.axaml",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditOrderWindow.axaml",
               "RelativeDocumentMoniker": "Stolyarova3103\\AddAndEditOrderWindow.axaml",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditOrderWindow.axaml",
               "RelativeToolTip": "Stolyarova3103\\AddAndEditOrderWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T12:04:05.923Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T12:04:05.923Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AdminAndManagerWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AdminAndManagerWindow.axaml.cs",
               "RelativeDocumentMoniker": "Stolyarova3103\\AdminAndManagerWindow.axaml.cs",
@@ -123,8 +84,7 @@
               "RelativeToolTip": "Stolyarova3103\\AdminAndManagerWindow.axaml.cs",
               "ViewState": "AgIAAHQAAAAAAAAAAAAkwH0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-31T09:07:37.837Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T09:07:37.837Z"
             },
             {
               "$type": "Document",
@@ -134,47 +94,80 @@
               "RelativeDocumentMoniker": "Stolyarova3103\\AddAndEditOrderWindow.axaml.cs",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditOrderWindow.axaml.cs",
               "RelativeToolTip": "Stolyarova3103\\AddAndEditOrderWindow.axaml.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAIwEIAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEgAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T12:04:05.435Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "AddAndEditProductWindow.axaml",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditProductWindow.axaml",
               "RelativeDocumentMoniker": "Stolyarova3103\\AddAndEditProductWindow.axaml",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditProductWindow.axaml",
               "RelativeToolTip": "Stolyarova3103\\AddAndEditProductWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T12:30:10.888Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T12:30:10.888Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "AddAndEditProductWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditProductWindow.axaml.cs",
               "RelativeDocumentMoniker": "Stolyarova3103\\AddAndEditProductWindow.axaml.cs",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AddAndEditProductWindow.axaml.cs",
               "RelativeToolTip": "Stolyarova3103\\AddAndEditProductWindow.axaml.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAuwH0AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAuwH0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-31T12:17:35.482Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Stolyarova3103\\OrdersWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml.cs",
+              "RelativeToolTip": "Stolyarova3103\\OrdersWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:30:20.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml",
+              "RelativeDocumentMoniker": "Stolyarova3103\\OrdersWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\OrdersWindow.axaml",
+              "RelativeToolTip": "Stolyarova3103\\OrdersWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T12:30:20.581Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\App.axaml",
+              "RelativeDocumentMoniker": "Stolyarova3103\\App.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\App.axaml",
+              "RelativeToolTip": "Stolyarova3103\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T12:31:02.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "AdminAndManagerWindow.axaml",
               "DocumentMoniker": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AdminAndManagerWindow.axaml",
               "RelativeDocumentMoniker": "Stolyarova3103\\AdminAndManagerWindow.axaml",
               "ToolTip": "C:\\Users\\User1.11\\source\\repos\\Stolyarova3103\\Stolyarova3103\\AdminAndManagerWindow.axaml",
               "RelativeToolTip": "Stolyarova3103\\AdminAndManagerWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-31T11:58:33.719Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T11:58:33.719Z"
             }
           ]
         }

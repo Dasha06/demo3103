@@ -58,9 +58,9 @@ public partial class OrdersWindow : Window
     {
         if (OrderListBox.SelectedItem != null && _user.Role.RoleName == "Администратор")
         {
-            Order product = OrderListBox.SelectedItem as Order;
+            Order order = OrderListBox.SelectedItem as Order;
 
-            AddAndEditOrderWindow addAndEdit = new AddAndEditOrderWindow(_user, Order);
+            AddAndEditOrderWindow addAndEdit = new AddAndEditOrderWindow(_user, order);
             addAndEdit.Show();
             Close();
         }
