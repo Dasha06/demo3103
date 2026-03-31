@@ -5,5 +5,16 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Stolyarova3103.MainWindow"
         Title="Stolyarova3103">
-    Welcome to Avalonia!
+    <StackPanel
+    Orientation="Vertical"
+    Spacing="10"
+    HorizontalAlignment="Center"
+    VerticalAlignment="Center"
+    Width="200">
+        <TextBlock Text="Авторизация" HorizontalAlignment="Center"/>
+        <TextBox Name="LoginBlock" Watermark="Логин"/>
+        <TextBox Name="PasswordBlock" PasswordChar="*" Watermark="Пароль"/>
+        <Button Click="Button_Click" Content="Войти" HorizontalAlignment="Center"/>
+        <Button Content="Войти как гость" Click="Button_Click" HorizontalAlignment="Center"/>
+    </StackPanel>
 </Window>

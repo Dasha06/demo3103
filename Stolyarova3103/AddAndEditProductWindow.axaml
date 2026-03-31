@@ -1,0 +1,24 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Stolyarova3103.AddAndEditProductWindow"
+        Title="AddAndEditProductWindow">
+  <StackPanel Spacing="10" Margin="15" 
+              HorizontalAlignment="Center" VerticalAlignment="Center">
+      <ComboBox Name="NameCatCombo" PlaceholderText="Наименование" HorizontalAlignment="Center"/>
+      <ComboBox Name="ManufCombo" PlaceholderText="Производитель" HorizontalAlignment="Center"/>
+      <ComboBox Name="ProviderCombo" PlaceholderText="Поставщик" HorizontalAlignment="Center"/>
+      <ComboBox Name="CategoryCombo" PlaceholderText="Категория" HorizontalAlignment="Center"/>
+      <ComboBox Name="UnitCombo" PlaceholderText="Единица измерения" HorizontalAlignment="Center"/>
+      <TextBox Name="DescriptionBox" Watermark="Описание" Width="200" 
+               Height="70" TextWrapping="WrapWithOverflow"/>
+      <TextBox Name="PriceBox" Watermark="Цена"/>
+      <TextBox Name="ActivDiscBox" Watermark="Действующая скидка"/>
+      <TextBox Name="CountBox" Watermark="Количество на складе"/>
+      <Button Content="Добавить фотографию" HorizontalAlignment="Center" Click="Button_Click"/>
+      <Image Height="100" HorizontalAlignment="Center" Name="PreviewImage"/>
+      <Button Content="Сохранить" Click="Button_Click_1"/>
+  </StackPanel>
+</Window>

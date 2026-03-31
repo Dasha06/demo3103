@@ -1,0 +1,51 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Stolyarova3103.UserWindow"
+        x:CompileBindings="False"
+        Title="UserWindow">
+  <DockPanel Margin="15">
+    <Grid ColumnDefinitions="*,*" 
+                DockPanel.Dock="Top" Margin="0,0,0,10">
+        <Button Content="Выйти" Click="Button_Click"/>
+        <TextBlock Grid.Column="2" Name="UserBlock" HorizontalAlignment="Right"/>
+    </Grid>
+      <ListBox Background="#7FFF00" Name="ProductListBox">
+      <ListBox.ItemTemplate>
+		  <DataTemplate>
+              <Border Background="{Binding Color}">
+			      <Grid ColumnDefinitions="100,500,200" ColumnSpacing="10">
+				      <Image Source="{Binding ProductImagesWithDef}" Grid.Column="0"/>
+                      <Grid Grid.Column="1" RowDefinitions="*,*,*,*,*,*,*">
+					      <StackPanel Orientation="Horizontal">
+						      <TextBlock Text="{Binding Category.CategoryName}"/>
+                              <TextBlock Text=" | "/>
+                              <TextBlock Text="{Binding Namecat.NamecatName}"/>
+                          </StackPanel>
+                          <TextBlock Grid.Row="1" 
+                                     TextWrapping="WrapWithOverflow"
+                                     Text="{Binding ProductDescription, StringFormat='Описание товара: {0}'}"/>
+                          <TextBlock Grid.Row="2" 
+                                     Text="{Binding Manufacturer.ManufacturerName, StringFormat='Производитель: {0}'}"/>
+                          <TextBlock Grid.Row="3" 
+                                     Text="{Binding Provider.ProviderName, StringFormat='Поставщик: {0}'}"/>
+                          <TextBlock Grid.Row="4" 
+                                     Text="{Binding ProductPrice, StringFormat='Цена: {0} руб.'}"/>
+                          <TextBlock Grid.Row="5" 
+                                     Text="{Binding Unit.UnitId, StringFormat='Единица измерения: {0}'}"/>
+                          <TextBlock Grid.Row="6" 
+                                     Text="{Binding ProductCount, StringFormat='Количество на складе: {0}'}"/>
+                      </Grid>
+                      <TextBlock Grid.Column="2"
+                                 VerticalAlignment="Center"
+                                 HorizontalAlignment="Center"
+                                 Text="{Binding ProductActiveDiscount, StringFormat='Действующая скидка: {0}'}"/>
+                  </Grid>
+              </Border>
+          </DataTemplate>
+      </ListBox.ItemTemplate>
+      </ListBox>
+  </DockPanel>
+</Window>
